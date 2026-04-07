@@ -1,0 +1,91 @@
+body {
+    background-color: #C1E1C1; /* Light Green background */
+    font-family: 'Comic Sans MS', cursive, sans-serif; /* Thoda stylish font */
+    margin: 0;
+    padding: 0;
+}
+
+#headerSection {
+    padding: 10px;
+    text-align: center;
+}
+
+#headerSection h1 {
+    font-size: 40px;
+}
+
+#mainSection {
+    padding: 20px;
+}
+
+/* Back aur Logout Buttons */
+#backbtn, #logoutbtn {
+    padding: 10px;
+    border-radius: 8px;
+    background-color: #3498db; /* Blue color */
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    float: left;
+    margin: 10px;
+}
+
+#logoutbtn {
+    float: right;
+}
+
+/* Profile aur Groups ke White Boxes */
+#Profile, #Group {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px; /* Rounded corners */
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.1);
+}
+
+#Profile {
+    width: 30%;
+    float: left;
+    text-align: left;
+}
+
+#Group {
+    width: 60%;
+    float: right;
+}
+
+/* Candidate details spacing */
+#candidate_info {
+    border-bottom: 1px solid silver;
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+}
+
+/* Vote Button Design */
+#votebtn {
+    padding: 8px 20px;
+    background-color: #3498db;
+    color: white;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+/* Jab vote ho jaye toh green button */
+#voted {
+    padding: 8px 20px;
+    background-color: #2ecc71; /* Green color */
+    color: white;
+    border-radius: 5px;
+    border: none;
+}
+
+#status_notvoted {
+    color: red;
+    font-weight: bold;
+}
+
+#status_voted {
+    color: green;
+    font-weight: bold;
+}

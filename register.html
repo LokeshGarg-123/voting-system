@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Voting System - Registration</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <center>
+        <div id="headerSection">
+            <h1>Online Voting System</h1>  
+        </div>
+        <hr>
+
+        <div id="registerSection">
+            <h2>Registration</h2>
+            <form action="../api/register.php" method="POST" enctype="multipart/form-data">
+                <input type="text" name="name" placeholder="Enter Name" required><br><br>
+                <input type="number" name="mobile" placeholder="Enter Mobile" required><br><br>
+                <input type="password" name="password" placeholder="Enter Password" required><br><br>
+                <input type="password" name="cpassword" placeholder="Confirm Password" required><br><br>
+                <input type="text" name="address" placeholder="Address" required><br><br>
+                
+                <div id="imageSection">
+                    Upload image: <input type="file" name="photo" required>
+                </div><br>
+                
+                <div id="roleSection">
+                    Select Role: 
+                    <select name="role">
+                        <option value="1">Group/Candidate</option>
+                        <option value="2">Voter</option>
+                    </select>
+                </div><br>
+                
+                <button type="submit" style="padding: 5px; font-size: 15px; background-color: #3498db; color: white; border-radius: 5px; border: none;">Register</button><br><br>
+                Already a user? <a href="../index.html">Login here</a>
+            </form>
+        </div>
+    </center>
+</body>
+</html>
